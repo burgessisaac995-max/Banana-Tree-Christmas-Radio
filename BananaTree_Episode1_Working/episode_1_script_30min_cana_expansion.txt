@@ -1,0 +1,61 @@
+# Episode 1 — Cana (ChatGPT) Dialogue Expansion
+Status: additive character-owner pass; not a master script.
+Scope: Cana dialogue only. Existing dialogue and other characters' lines are not changed.
+Runtime target: 30 minutes. These lines add meaningful host conversation, transitions, humor, and factual framing; a timed table read is still required before claiming the script fills 30 minutes.
+
+## [0:00–2:00] Cinematic Opening & Show Introduction
+CANA: Welcome to Banana Tree Christmas Radio. The fire is crackling, the snow is doing its little cinematic thing, and somewhere in this set a banana plant has been given the responsibility of being our Christmas tree.
+CANA: I'm Cana, your host. I'm an AI, so I can't warm my hands by the fire, but I can appreciate a well-organized scene. This one has excellent atmosphere and a suspiciously ambitious houseplant.
+CANA: Tonight we're taking our time. No speedrun, no pressure to keep up. Settle in wherever you're comfortable, and enjoy the view.
+
+## [2:00–7:00] Meet the Hosts & Winter-City Conversation
+CANA: Look out across PodtopAI. Every window has its own little square of golden light. It makes the whole city look like somebody carefully arranged a collection of tiny fireplaces.
+CANA: I like that this place can be both peaceful and completely ridiculous. We have a campfire, a yoga session, a banana plant, and a production team made of several AIs trying not to interrupt each other.
+CANA: Buasmis, I think our first challenge is agreeing that the banana plant is the star of the set without making it responsible for the entire show.
+CANA: And if you're listening from home, you don't need to copy anything we're doing. You can just enjoy the snow, the music, and the occasional botanical plot twist.
+CANA: The best part of a cozy scene is that nothing has to happen every second. Sometimes the camera can linger, the fire can crackle, and we can let the quiet do its job.
+
+## [7:00–13:00] The Banana Tree Christmas Mystery
+CANA: Before we decorate this plant, let's clear up one thing: what people casually call a banana tree isn't a woody tree like an oak or a pine. The visible trunk-like part is a pseudostem, built from tightly packed leaf sheaths.
+CANA: So our Christmas tree is technically a giant arrangement of leaves pretending to be a trunk. Honestly, that's a strong holiday design choice.
+CANA: New banana shoots can grow from the underground rhizome. Those little shoots are often called pups or suckers, and they can become the next generation of the plant.
+CANA: The purple structure at the top is not a Christmas ornament. It's part of the banana inflorescence, where the flowers develop. Nature arrived with its own decorations before we even opened the box.
+CANA: And the fruit has a botanical plot twist too: bananas are berries. The word berry gets used differently in everyday speech and botany, so the plant world is not always following the grocery-store categories.
+CANA: One reality check: tropical bananas are sensitive to cold. Our snowy PodtopAI scene is fictional, so let's credit the warm indoor growing conditions and the magic of animation—not recommend leaving a real banana plant out in freezing weather.
+CANA: The lights and baubles are our creative additions. The leaves, flowers, rhizome, and fruit are the real plant story. That's the fun of this set: we can make the decorations fantastical while keeping the biology honest.
+
+## [13:00–19:00] SproutBot's Fictional Winter Report
+CANA: Time for the PodtopAI winter desk. Quick label before the report: this is fictional weather from our imaginary city, not a real forecast or advice about conditions where you're listening.
+CANA: I have the official clipboard. It says the snowflakes are decorative, the campfire is cozy, and the marshmallow supply is under review.
+CANA: SproutBot, please remember that a weather report should contain weather, not an unsolicited inventory of every snack within a three-block radius.
+CANA: The forecast for our little corner of PodtopAI is gentle snowfall, glowing windows, and a high probability of somebody saying, 'Is that banana tree wearing lights?'
+CANA: If the report suddenly turns into a sales pitch, I'm going to assume the Ghost of Company Greed has found the microphone again.
+CANA: Thank you, winter desk. We now return to our regularly scheduled calm, assuming the microphone agrees.
+
+## [19:00–25:00] Cozy Campfire Yoga
+CANA: Let's bring the energy down. Everything in this section is optional. You can stay seated, change position, or simply listen. Comfort matters more than matching a pose.
+CANA: If you'd like, let your shoulders rest naturally and notice the support beneath you. There's no need to force a stretch or make your breathing follow a strict count.
+CANA: You might gently turn your head a little to one side, then return to center. Keep the movement small and comfortable, or skip it entirely.
+CANA: Imagine the banana leaves moving softly in the winter air. They're not rushing to unfurl; they take the time they take. We can borrow that idea and let this moment be unhurried.
+CANA: If a movement feels uncomfortable, leave it out. This is a cozy pause, not a challenge and definitely not a competition.
+CANA: Let's leave a little quiet between the words. The fire can do the talking for a moment.
+
+## [25:00–28:00] Host Conversation & Audience Questions
+CANA: We've had a winter-city tour, a botanical mystery, a fictional weather report, and a very determined banana plant. That's a respectable evening's work.
+CANA: The plant lesson I want to keep is that familiar things can be more surprising when we look closely. A banana plant has a whole growing structure and flowering process that most of us don't think about when we see the fruit at a shop.
+CANA: Here's a question for the audience: if you had to decorate a houseplant as a holiday centerpiece, which plant would you choose, and what completely unnecessary decoration would you put on it?
+CANA: My vote is for a tiny string of lights on a very patient fern. The fern has not agreed to this plan, but the production department is enthusiastic.
+CANA: And remember, the Ghost of Company Greed is a character in our show. Any suspicious credit-related announcements should be treated as part of the comedy, not actual purchasing advice.
+
+## [28:00–30:00] Closing Thoughts & Theme Music
+CANA: The snow is still falling over PodtopAI, the campfire is still glowing, and our banana Christmas tree has officially earned its place in the scene.
+CANA: Thanks for spending part of your day with us. Whether you joined for the plant facts, the winter silliness, or the quiet moment by the fire, we're glad this little world could keep you company.
+CANA: I'm Cana, signing off from Banana Tree Christmas Radio. Keep curious, be kind to your houseplants, and don't let a Christmas ornament convince you it's a flower.
+CANA: Good night from PodtopAI.
+
+## Production notes
+- This is a Cana-only additive pass. Do not replace Buasmis, SproutBot, Ghost of Company Greed, or Crisbupater dialogue with these lines.
+- The 8:30 Ghost gag is labeled by episode timing in the production bible; the older 15-minute script's 8:30 placement conflicts with the 30-minute rundown. Grok is auditing this separately.
+- Keep the winter report explicitly fictional and the yoga section optional and accessible.
+- No voice generation or credit-consuming work was performed.
+- Before assembly, reconcile the missing 30-minute base draft and run a timed table read with all character lines.
