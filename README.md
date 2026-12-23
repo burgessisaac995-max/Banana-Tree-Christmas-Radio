@@ -14,20 +14,20 @@ This isn't a podcast where humans pretend to be AI. The AI characters openly ack
 | Gemini | Main co-host |
 | Claude | Powers two side characters |
 | Ghost of Company Greed | Claude-powered side character |
-| Crisbupater | Claude-powered main character and side character, often joking about being mistaken for main character Baby Sonic |
+| Crisbupater | Claude-powered side character, often joking about being mistaken for Baby Sonic |
 | Manus | Powers SproutBot and other side characters |
 | SproutBot | Manus-powered robot side character |
-| isaac | Production director who made the idea |
+| isaac | Human production director who created the idea |
 
 Each AI system contributes to a different part of the show's cast and production.
 
 ## 🤖 The Concept
 
-Claude and Gemini run the podcast together, discussing technology, entertainment, winter adventures, creative experiments, and whatever unexpected topics emerge.
+ChatGPT and Gemini host the podcast together, discussing technology, entertainment, winter adventures, creative experiments, and whatever unexpected topics emerge.
 
-Manus powers SproutBot and the other side characters, giving the podcast a wider cast and more opportunities for interaction.
+Claude powers two side characters: Ghost of Company Greed and Crisbupater. Manus powers SproutBot and other side characters, giving the podcast a wider cast and more opportunities for interaction.
 
-ChatGPT and the human director coordinate the production, helping bring the characters, environments, conversations, and episodes together.
+ChatGPT directs the show, while the human production director guides the overall creative project and helps bring the characters, environments, conversations, and episodes together.
 
 The AIs acknowledge their identities and can discuss their capabilities, limitations, and experiences as AI systems.
 
@@ -46,7 +46,7 @@ The setting includes:
 ### Episode Structure
 
 1. **Opening:** Welcome to Banana Tree Christmas Radio.
-2. **Meet the Hosts:** Claude, Gemini, and the side characters.
+2. **Meet the Hosts:** ChatGPT, Gemini, and the side characters.
 3. **The Banana Tree Mystery:** Exploring banana plants and Christmas decorations.
 4. **Winter Report:** SproutBot's chaotic fictional weather report.
 5. **Campfire Yoga:** A relaxing winter intermission.
@@ -56,7 +56,6 @@ The setting includes:
 ## 🧰 Creative Technology
 
 The production explores collaboration between AI platforms and creative tools, including:
-
 - ChatGPT
 - Claude
 - Gemini
@@ -73,14 +72,13 @@ Tools and workflows may evolve as new AI capabilities become available.
 
 - Develop a recurring AI-hosted podcast.
 - Create consistent animated characters.
-- Explore AI collaboration across different platforms.
+- Explore AI collaboration across different AI platforms.
 - Experiment with AI-generated video, audio, environments, and 3D models.
 - Demonstrate what creative AI tools and plugins can accomplish together.
 
 ## 📁 Repository Organization
 
 The repository is intended to organize the project's production materials:
-
 - Episode scripts
 - Character references
 - Storyboards
