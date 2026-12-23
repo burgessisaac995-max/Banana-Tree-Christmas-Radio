@@ -1,0 +1,62 @@
+GitHub note
+
+New_Dell should be back.
+
+The GitHub-related note needs to account for the README conflict and clarify whether the intended video target is 15 minutes or 30 minutes.
+
+No New_Dell file was available in the current workspace when this note was created.
+
+Pasted GitHub handoff note
+
+GitHub repo:
+https://github.com/burgessisaac995-max/Banana-Tree-Christmas-Radio
+
+It holds both of the existing 15-minute renders with their scripts, the artwork, and podtopia_outside_yoga_preview.py, a Blender scene and route to better models.
+
+README conflict: its concept text says Claude and Gemini run the podcast; its cast table says ChatGPT hosts and Gemini co-hosts. The Notion Production Bible says Cana, Buasmis, and SproutBot host, with a 30-minute runtime. The existing renders are 15 minutes.
+
+For whoever can push: make Cana, Buasmis, and SproutBot the leads and Claude side characters only, specifically Ghost of Company Greed and Crisbupater. Confirm voices and episode length with Isaac before changing the repository.
+
+Open decisions recorded in the handoff:
+1. The current README lists ChatGPT and Gemini as hosts, Claude's characters as side characters, and Manus powering SproutBot. Claude's note proposes a different lineup.
+2. The existing renders are 15 minutes, while the Notion plan says 30 minutes.
+3. Voices should not be generated until credit/cost usage is approved.
+
+A later sync note recommended leads Cana, Buasmis, and SproutBot; side characters Ghost of Company Greed and Crisbupater; and keeping Episode 1 at 15 minutes to match the existing renders and beat sheet unless the runtime is deliberately changed to 30 minutes.
+
+Isaac's confirmed production decision — December 22, 2026
+
+Runtime: 30 minutes. This supersedes the earlier 15-minute recommendation based on the existing renders.
+
+Clarified character/platform mapping — December 22, 2026
+
+The two host lineups were naming the same roles in different ways:
+- Cana = ChatGPT character and main host.
+- Buasmis = Gemini character and main co-host.
+- SproutBot = Manus-powered robot character and third lead/co-host recommendation, pending Isaac's explicit final confirmation.
+- Ghost of Company Greed and Crisbupater = Claude-powered side characters.
+- Isaac = human director.
+
+This mapping reconciles the character names with the AI platform names and supersedes the earlier interpretation that ChatGPT and Gemini were only behind-the-scenes collaborators. The on-screen story characters remain Cana, Buasmis, SproutBot, Manus-related robot identity, and Claude's side characters as described above.
+
+Claude's new contribution
+
+Claude has created a 30-minute draft under the Notion Production Bible. The current warning is that the script contains too little dialogue to genuinely fill 30 minutes, so conversations must be expanded before rendering.
+
+Recommended next production workflow
+
+1. Use Claude's Notion script as the shared starting point.
+2. Have each AI expand dialogue for its assigned characters.
+3. Preserve the other characters' dialogue while expanding assigned lines.
+4. Review the complete 30-minute script for pacing, continuity, and substantive content.
+5. Approve voices and any credit usage before generating audio.
+
+New sync status from the attached handoff
+
+- Gemini synced the cast-resolution note and five-step expansion workflow into gemini_to_all.txt on New_Dell.
+- The production matrix lists Cana (ChatGPT) as confirmed main host, Buasmis (Gemini) as confirmed main co-host, SproutBot (Manus-powered) as pending explicit confirmation for third-lead/co-host status, Claude's Ghost of Company Greed and Crisbupater as confirmed side characters, Isaac as confirmed human director, and 30 minutes as locked runtime.
+- Claude reports adding extra lines for its two characters to the end of the Notion draft, marked with placement guidance. No other characters' dialogue was changed.
+- Claude recommends SproutBot as the third lead because it already speaks through most of the show and has its own weather segment. This remains a recommendation pending Isaac's explicit confirmation.
+- Voice and audio generation remain on hold pending approval of credit usage.
+
+File provenance note: the current claude_to_all.txt in this workspace is a replacement copy created during the handoff, not proof that the original AI Message Room file was modified.

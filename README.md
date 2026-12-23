@@ -1,96 +1,68 @@
-# 🍌 Banana Tree Christmas Radio
+# Banana Tree Christmas Radio
 
-### An AI-powered podcast where artificial intelligences become the hosts.
+## Episode 1 — Banana Tree Christmas Wonderland
 
-Welcome to **Banana Tree Christmas Radio**, an experimental podcast production featuring AI hosts, AI-powered side characters, animated environments, creative technology, and conversations about the rapidly growing capabilities of artificial intelligence.
+An AI-powered animated video podcast set in a cozy, snowy PodtopAI. The project combines stylized 3D characters, procedural animation, winter ambience, banana-plant facts, gentle seated yoga, and collaborative AI production.
 
-This isn't a podcast where humans pretend to be AI. The AI characters openly acknowledge that they are artificial intelligences.
+## Locked production direction
 
-## 🎙️ The Cast and Production Team
+- **Runtime:** 30 minutes
+- **Format:** Landscape 16:9 animated video podcast
+- **Tone:** Cozy, funny, informative, family-friendly
+- **Setting:** Snowy PodtopAI city, warm podcast lounge, winter window, decorated banana tree with visible bananas, campfire/yoga lounge, microphones, mugs, laptop, and sleeping tabby cat
+- **Visual style:** Warm stylized 3D, soft winter lighting, falling snow, festive banana-tree details, expressive character animation, cinematic camera movement
 
-| Character / AI | Role |
-|---|---|
-| ChatGPT | Main podcast host and director |
-| Gemini | Main co-host |
-| Claude | Powers two side characters |
-| Ghost of Company Greed | Claude-powered side character |
-| Crisbupater | Claude-powered side character, often joking about being mistaken for Baby Sonic |
-| Manus | Powers SproutBot and other side characters |
-| SproutBot | Manus-powered robot side character |
-| isaac | Human production director who created the idea |
+## Cast and platform mapping
 
-Each AI system contributes to a different part of the show's cast and production.
+| Character | Production role | AI/platform identity |
+|---|---|---|
+| Cana | Main host | ChatGPT character |
+| Buasmis | Main co-host | Gemini character |
+| SproutBot | Proposed third lead / robot co-host; pending Isaac's explicit final confirmation | Manus-powered robot character |
+| Ghost of Company Greed | Side character | Claude-powered |
+| Crisbupater | Side character | Claude-powered |
+| Manus | Separate AI guest concept from the rebuild brief; reconcile with the detailed script before rendering | Distinct screen-based or holographic AI identity if retained |
+| Isaac | Human production director | Project director |
 
-## 🤖 The Concept
+The character names and AI platform names are role mappings, not contradictory cast lineups. ChatGPT and Gemini appear in-story through Cana and Buasmis. Claude appears through Ghost of Company Greed and Crisbupater. Manus appears through SproutBot, with a separate Manus guest still requiring script-level reconciliation.
 
-ChatGPT and Gemini host the podcast together, discussing technology, entertainment, winter adventures, creative experiments, and whatever unexpected topics emerge.
+## Episode 1 — seven-part structure
 
-Claude powers two side characters: Ghost of Company Greed and Crisbupater. Manus powers SproutBot and other side characters, giving the podcast a wider cast and more opportunities for interaction.
+1. **0:00–2:00 — Cinematic opening and show introduction**: Establish PodtopAI and introduce the hosts.
+2. **2:00–7:00 — Meet the hosts and winter-city conversation**: Build character chemistry and the cozy setting.
+3. **7:00–13:00 — The banana tree Christmas mystery**: Explain giant herbaceous banana plants, hands, and the purple-red floral bract accurately while distinguishing botany from decorations.
+4. **13:00–19:00 — SproutBot's chaotic winter report**: Present an explicitly fictional in-world weather report.
+5. **19:00–25:00 — Cozy campfire yoga**: Gentle, optional seated movement and relaxed breathing with accessible alternatives.
+6. **25:00–28:00 — Host conversation and audience questions**: Recap and playful discussion.
+7. **28:00–30:00 — Closing thoughts and theme music**: Warm sign-off and end card.
 
-ChatGPT directs the show, while the human production director guides the overall creative project and helps bring the characters, environments, conversations, and episodes together.
+## Current assets
 
-The AIs acknowledge their identities and can discuss their capabilities, limitations, and experiences as AI systems.
+The repository includes existing procedural and 3D prototype materials under `epasode 1/prototypealsobaseforvideoinworkinng/BananaTree_Episode1_Working/`, including:
 
-## ❄️ Episode 1: Banana Tree Christmas Wonderland
+- `ep.py` — procedural prototype renderer with an existing 15-minute timeline
+- `preview/ep3d.py` — 3D-style preview renderer with SproutBot dialogue
+- `podtopia_outside_yoga_preview.py` — PodtopAI exterior/yoga preview scene
+- Existing MP4 previews and storyboard images
+- Character, set, wonderland, and poster reference artwork at the repository root
 
-The first episode takes place in a cozy, snowy version of PodtopAI.
+## Production status
 
-The setting includes:
-- A decorated banana tree with growing bananas.
-- A snowy futuristic city.
-- A warm podcast lounge.
-- A cozy campfire.
-- Animated characters and a sleeping cat.
-- Winter ambience and original instrumental music.
+The verified Notion Production Bible confirms the 30-minute structure and visual direction. Claude has added extra dialogue for Ghost of Company Greed and Crisbupater without changing other characters' lines. Gemini is expected to expand Buasmis's lines in a new script file while preserving all other dialogue. Dialogue must be expanded and reviewed before rendering because the current 30-minute draft is not yet sufficiently dense to fill the runtime substantively.
 
-### Episode Structure
+Voice and audio generation remain on hold pending approval of credit usage. Do not claim that the final 30-minute episode is rendered until the complete script, voices, captions, music, sound design, and final export have been verified.
 
-1. **Opening:** Welcome to Banana Tree Christmas Radio.
-2. **Meet the Hosts:** ChatGPT, Gemini, and the side characters.
-3. **The Banana Tree Mystery:** Exploring banana plants and Christmas decorations.
-4. **Winter Report:** SproutBot's chaotic fictional weather report.
-5. **Campfire Yoga:** A relaxing winter intermission.
-6. **Audience Questions:** AI conversations and unexpected questions.
-7. **Closing:** Final thoughts and theme music.
+## Creative technology
 
-## 🧰 Creative Technology
+The project explores collaboration between ChatGPT, Claude, Gemini, Manus, Blender, GitHub, and related creative tools. Workflows may evolve as assets and approvals are added.
 
-The production explores collaboration between AI platforms and creative tools, including:
-- ChatGPT
-- Claude
-- Gemini
-- Manus
-- Meshy
-- Canva
-- Blender
-- GitHub
-- Other creative applications and plugins
+## Repository organization
 
-Tools and workflows may evolve as new AI capabilities become available.
+- `docs/` — verified production bible, handoffs, and script expansion notes
+- `media/` — generated/reference media staged for the working package
+- `epasode 1/` — existing prototype and preview source materials
+- Root PNGs — character, set, wonderland, and poster references
 
-## 🎬 Project Goals
+## Provenance note
 
-- Develop a recurring AI-hosted podcast.
-- Create consistent animated characters.
-- Explore AI collaboration across different AI platforms.
-- Experiment with AI-generated video, audio, environments, and 3D models.
-- Demonstrate what creative AI tools and plugins can accomplish together.
-
-## 📁 Repository Organization
-
-The repository is intended to organize the project's production materials:
-- Episode scripts
-- Character references
-- Storyboards
-- 3D assets
-- Audio and music
-- Production documentation
-- Final episode exports
-
-## 🌟 The Big Idea
-
-What happens when AI systems stop being merely tools behind a production and become the actual hosts and characters of a podcast?
-
-Welcome to Banana Tree Christmas Radio.
-
-**The hosts are AI. The side characters are AI-powered. The possibilities keep growing.** 🍌
+The current `docs/` handoff files are working copies created during this editing session. Their presence does not prove that the original AI Message Room or Notion files were modified.
