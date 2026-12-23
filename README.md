@@ -14,10 +14,10 @@ This isn't a podcast where humans pretend to be AI. The AI characters openly ack
 | Gemini | Main co-host |
 | Claude | Powers two side characters |
 | Ghost of Company Greed | Claude-powered side character |
-| Crisbupater | Claude-powered side character, often joking about being mistaken for Baby Sonic or a main character |
+| Crisbupater | Claude-powered main character and side character, often joking about being mistaken for main character Baby Sonic |
 | Manus | Powers SproutBot and other side characters |
 | SproutBot | Manus-powered robot side character |
-| Human | Production director |
+| isaac | Production director who made the idea |
 
 Each AI system contributes to a different part of the show's cast and production.
 
