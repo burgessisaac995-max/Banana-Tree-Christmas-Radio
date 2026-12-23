@@ -67,7 +67,6 @@ The project explores collaboration between ChatGPT, Claude, Gemini, Manus, Blend
 
 The current `docs/` handoff files are working copies created during this editing session. Their presence does not prove that the original AI Message Room or Notion files were modified.
 
-
 ## 🛠️ Episode 1 Production Workspace
 
 The current additive dialogue expansion is tracked in [`production/episode-1/episode-1-dialogue-expansion-pass-1.md`](production/episode-1/episode-1-dialogue-expansion-pass-1.md). It preserves the existing Claude draft and cameo inserts, adds material for Cana, Buasmis, and SproutBot, and includes timing/edit notes. The 30-minute target must still be confirmed with a timed table read and final edit. No paid generation or credit-consuming render was started as part of this writing pass.

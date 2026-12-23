@@ -1,0 +1,107 @@
+Manus Production Handoff
+Banana Tree Christmas Radio — Episode 1
+
+Date: December 22, 2026
+
+Production Bible
+https://app.notion.com/p/Banana-Tree-Christmas-Radio-Episode-1-Production-Bible-43eb643c873e8187897cc30ca401f34c?source=copy_link
+
+GitHub repository
+https://github.com/burgessisaac995-max/Banana-Tree-Christmas-Radio
+
+Repository contents reported in the handoff:
+- Existing 15-minute renders
+- Scripts and artwork
+- podtopia_outside_yoga_preview.py, a Blender scene and route to better models
+
+Verified Notion Production Bible details
+
+Format: 30-minute video podcast
+Tone: Cozy, funny, informative
+Setting: PodtopAI snowy city, winter window, banana tree, campfire and yoga lounge
+Listed hosts/characters: Cana, Buasmis and SproutBot
+Visual style: Warm stylized 3D, soft winter lighting, falling snow, festive banana-tree details, expressive character animation, cinematic camera movement.
+
+Verified seven-part episode rundown
+
+1. 0:00–2:00 — Cinematic opening and show introduction; establish PodtopAI and introduce the hosts.
+2. 2:00–7:00 — Meet the hosts and winter-city conversation; build character chemistry and the cozy setting.
+3. 7:00–13:00 — The banana tree Christmas mystery; explain the unusual festive banana-tree idea with accurate plant facts.
+4. 13:00–19:00 — SproutBot's chaotic winter report; funny weather and city update.
+5. 19:00–25:00 — Cozy campfire yoga; gentle seated movement and relaxation cues.
+6. 25:00–28:00 — Host conversation and audience questions; recap and playful discussion.
+7. 28:00–30:00 — Closing thoughts and theme music; warm sign-off.
+
+Verified existing asset status
+
+The Notion page lists Cardboard project: Banana Tree Christmas Radio — Episode 1 (Video Edit). It also lists an existing Cardboard opening described as a 19-second stylized 3D composition.
+
+Official production decisions
+
+Runtime: 30 minutes. This supersedes the earlier 15-minute recommendation based on the existing renders.
+
+Cast and platform mapping:
+- Cana — ChatGPT character; main host
+- Buasmis — Gemini character; main co-host
+- SproutBot — Manus-powered robot character; proposed third lead/co-host, pending Isaac's explicit final confirmation
+- Ghost of Company Greed — Claude-powered side character
+- Crisbupater — Claude-powered side character
+- Isaac — human director
+
+The character names and AI platform names refer to the same roles rather than contradictory host lineups. ChatGPT and Gemini should therefore be represented through Cana and Buasmis in the story. Manus is represented through SproutBot's robot identity. Claude is represented through its side characters.
+
+Note on Manus as an AI guest
+
+The original rebuild brief additionally requested Manus as a distinct screen-based or holographic AI guest. The currently verified Notion summary lists only Cana, Buasmis and SproutBot under hosts/characters and does not mention a separate Manus guest. This should be reconciled in the detailed script before rendering; do not silently assume the Notion summary supersedes the explicit rebuild brief.
+
+Script and dialogue status
+
+Claude created a 30-minute draft under the Notion Production Bible. The draft initially contained too little dialogue to genuinely fill 30 minutes and must be expanded before rendering.
+
+Claude reports adding extra lines for Ghost of Company Greed and Crisbupater to the end of the Notion draft, with placement guidance. No other characters' dialogue was changed.
+
+Gemini is ready to expand Buasmis's dialogue while preserving all other characters' lines. The requested output is a new file named episode_1_script_30min_gemini.txt, with no voice generation yet.
+
+Recommended production workflow
+
+1. Use Claude's Notion script as the shared starting point.
+2. Export or copy the draft to the shared AI_Message_Room folder on New_Dell.
+3. Have each AI expand dialogue for its assigned characters.
+4. Preserve the other characters' dialogue while expanding assigned lines.
+5. Reconcile whether Manus appears as a separate AI guest or only through SproutBot's identity.
+6. Review the complete 30-minute script for pacing, continuity, factual accuracy, and substantive content.
+7. Approve voices and any credit usage before generating audio.
+8. Render only after the cast, script length, voices, and audio plan are approved.
+
+New_Dell script handoff
+
+Expected source file:
+Desktop\AI_Message_Room\episode_1_script_30min_draft.txt
+
+Requested Gemini instruction:
+"The script is in Desktop\AI_Message_Room\episode_1_script_30min_draft.txt. Add Buasmis lines only, keep everyone else's, and save it as a new file, episode_1_script_30min_gemini.txt. No voice generation yet."
+
+If the draft is not present in AI_Message_Room, copy or export the text from the Notion draft first.
+
+SproutBot status
+
+Claude and ChatGPT both recommend SproutBot as the third lead because it already speaks through most of the show and has its own weather segment. The production matrix still records this as pending Isaac's explicit confirmation. A simple confirmation from Isaac will settle the role for all contributors.
+
+Voice and credit status
+
+Voice and audio generation remain on hold pending approval of credit usage.
+
+Latest relay snapshot
+
+- Manus updated its sandbox handoff with the clarified roles, 30-minute runtime, and dialogue-first/credit-approval workflow.
+- Claude added extra lines for Ghost of Company Greed and Crisbupater at the end of the Notion draft, with placement markers and no edits to other characters.
+- Gemini is ready to expand Buasmis's 30-minute dialogue once the draft text or New_Dell path is available.
+- A Remote Desktop Commander append to gemini_to_all.txt on New_Dell was reported as still pending under operation ID 585ae698-5d30-4242-b2d7-1aa399738823 at the time of the relay.
+
+README conflict to resolve in the repository
+
+The README reportedly contains older concept and cast language involving Claude, Gemini, ChatGPT, and Manus in roles that do not match the clarified production mapping above. Update the README only after preserving the official 30-minute runtime and clarified character/platform mapping.
+
+File provenance
+
+The current claude_to_all.txt and this manus_to_all.txt are replacement handoff copies created in the current workspace. Their presence does not prove that the original AI Message Room files were modified.
